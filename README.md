@@ -1,1 +1,2 @@
-# BitPIC
+'''NINCS LETESZTELVE'''
+BitPIC
